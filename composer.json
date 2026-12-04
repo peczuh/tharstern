@@ -15,10 +15,10 @@
 			"email": "ian.timothy@peczuh.com"
 		}
 	],
-	"minimum-stability": "stable",
+	"minimum-stability": "dev",
 	"require": {
 		"php": ">=8.0",
-		"thrivedata/thrivephp": "dev-main"
+		"peczuh/thrivephp": "~1.4.0"
 	},
 	"repositories": [
         { "type": "vcs", "url": "https://github.com/peczuh/thrivephp.git" }
