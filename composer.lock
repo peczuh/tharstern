@@ -1,0 +1,62 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "550f7d88fbdc9a6dc1109d6088ee93f1",
+    "packages": [
+        {
+            "name": "peczuh/thrivephp",
+            "version": "v1.4.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/peczuh/thrivephp.git",
+                "reference": "c13d0ece82c0472ee267217977ec86c4fe41a5db"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/peczuh/thrivephp/zipball/c13d0ece82c0472ee267217977ec86c4fe41a5db",
+                "reference": "c13d0ece82c0472ee267217977ec86c4fe41a5db",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "php": ">=8.5"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "ThriveData\\ThrivePHP\\": "src/"
+                }
+            },
+            "license": [
+                "MPL-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Ian Timothy",
+                    "email": "ian@thrivedata.it",
+                    "homepage": "https://thrivedata.it"
+                }
+            ],
+            "description": "A simple PHP framework.",
+            "homepage": "https://github.com/peczuh/thrivephp",
+            "support": {
+                "source": "https://github.com/peczuh/thrivephp/tree/v1.4.1"
+            },
+            "time": "2026-12-02T17:18:53+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "dev",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.0"
+    },
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}
