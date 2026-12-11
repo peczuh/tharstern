@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "550f7d88fbdc9a6dc1109d6088ee93f1",
+    "content-hash": "543de5b0b60c7ae9e14682f77f0a4832",
     "packages": [
         {
             "name": "peczuh/thrivephp",
-            "version": "v1.4.1",
+            "version": "v1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/peczuh/thrivephp.git",
-                "reference": "c13d0ece82c0472ee267217977ec86c4fe41a5db"
+                "reference": "a1fe74418801b2cee177304117b867f750ec49ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/peczuh/thrivephp/zipball/c13d0ece82c0472ee267217977ec86c4fe41a5db",
-                "reference": "c13d0ece82c0472ee267217977ec86c4fe41a5db",
+                "url": "https://api.github.com/repos/peczuh/thrivephp/zipball/a1fe74418801b2cee177304117b867f750ec49ab",
+                "reference": "a1fe74418801b2cee177304117b867f750ec49ab",
                 "shasum": ""
             },
             "require": {
@@ -43,20 +43,20 @@
             "description": "A simple PHP framework.",
             "homepage": "https://github.com/peczuh/thrivephp",
             "support": {
-                "source": "https://github.com/peczuh/thrivephp/tree/v1.4.1"
+                "source": "https://github.com/peczuh/thrivephp/tree/v1.5.0"
             },
-            "time": "2026-12-02T17:18:53+00:00"
+            "time": "2026-12-11T22:22:42+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.0"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
