@@ -2,7 +2,8 @@
 	namespace Peczuh\Tharstern;
 	
 	use ThriveData\ThrivePHP\ContextException;
-	use ThriveData\ThrivePHP\CURL;
+	use ThriveData\ThrivePHP\CURL\BadRequest;
+	use ThriveData\ThrivePHP\CURL\CURL;
 	use ThriveData\ThrivePHP\Log;
 
 	class API
@@ -149,7 +150,7 @@
 
 			try {
 				$c = new CURL($url, method: CURL::POST, headers: $this->headers);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				throw new InvalidRequest($e->getMessage(), previous: $e, context: $e->getContext());
 			}
 
@@ -164,7 +165,7 @@
 			
 			try {
 				$c = new CURL($url, method: CURL::POST, headers: $this->headers, data: $json);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				$cxt = $e->getContext()['json'];
 				$msg = '';
 				
@@ -210,7 +211,7 @@
 			
 			try {
 				$c = new CURL($url, method: CURL::POST, headers: $this->headers, data: $json);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				throw new InvalidRequest($e->getMessage(), previous: $e, context: $e->getContext());
 			}
 				
@@ -233,7 +234,7 @@
 			
 			try {
 				$c = new CURL($url, method: CURL::GET, headers: $this->headers, query: ['id' => $id, 'jobNo' => $num]);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				throw new InvalidRequest($e->getMessage(), previous: $e, context: $e->getContext());
 			}
 			
@@ -252,7 +253,7 @@
 
 			try {
 				$c = new CURL($url, method: CURL::POST, headers: $this->headers, data: $json);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				throw new InvalidRequest($e->getMessage(), previous: $e, context: $e->getContext());
 			}
 
@@ -271,7 +272,7 @@
 			
 			try {
 				$c = new CURL($url, method: CURL::POST, headers: $this->headers, data: $json);
-			} catch (\ThriveData\ThrivePHP\BadRequest $e) {
+			} catch (BadRequest $e) {
 				throw new InvalidRequest($e->getMessage(), previous: $e, context: $e->getContext());
 			}
 			
